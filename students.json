@@ -1,0 +1,30 @@
+[
+    {
+        "id": "255695",
+        "name": "samin",
+        "age": "25",
+        "email": "samin36@gmail.com",
+        "course": "CSC 231"
+    },
+    {
+        "id": "255696",
+        "name": "labib",
+        "age": "24",
+        "email": "labib24@gmail.com",
+        "course": "ENG 244"
+    },
+    {
+        "id": "255697",
+        "name": "Minhaz",
+        "age": "26",
+        "email": "min007@gmail.com",
+        "course": "EEN 183"
+    },
+    {
+        "id": "2556978",
+        "name": "Hasan",
+        "age": "24",
+        "email": "hasan435@gmail.com",
+        "course": "ENV 324"
+    }
+]
